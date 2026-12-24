@@ -1,13 +1,16 @@
 # SusLifePath Paper 0: code and data
 
+[![Article](https://img.shields.io/badge/article-10.1016%2Fj.asr.2026.12.079-blue.svg)](https://doi.org/10.1016/j.asr.2026.12.079)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20554997.svg)](https://doi.org/10.5281/zenodo.20554997)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Companion repository for the manuscript
+Code and data of the article
 
-> Toson, F. *A simplified engineering algorithm for collision risk assessment and classification of LEO satellites.* Advances in Space Research, 2026, under revision. Pre-print: [arXiv:2606.17947](https://doi.org/10.48550/arXiv.2606.17947).
+> Toson, F. (2026). A simplified engineering algorithm for collision risk assessment and classification of LEO satellites. *Advances in Space Research*. https://doi.org/10.1016/j.asr.2026.12.079 (open access, CC BY 4.0). Pre-print: [arXiv:2606.17947](https://doi.org/10.48550/arXiv.2606.17947).
 
-The MATLAB toolchain reproduces all numerical results, figures and tables of the paper from a May 2026 Celestrak General Perturbations catalogue snapshot. Version 2.1 is the revision for Advances in Space Research: a catalogued mission is removed from its own shell count (`mission.in_catalogue = true`), the two indices are evaluated for all 14 727 active LEO objects in place of the N = 100 sample, and two analyses are added (Sentinel-6 end-of-life options, collision avoidance). The scripts of the submitted version are kept and marked as such.
+The MATLAB toolchain reproduces all numerical results, figures and tables of the paper from a May 2026 Celestrak General Perturbations catalogue snapshot. Version 2.1 is the one behind the published article: a catalogued mission is removed from its own shell count (`mission.in_catalogue = true`), the two indices are evaluated for all 14 727 active LEO objects in place of the N = 100 sample of the submitted version (statistics on 14 719: the other eight have no other operational object in their shell), and two analyses are added (Sentinel-6 end-of-life options, collision avoidance). The scripts of the submitted version are kept and marked as such.
+
+The article cites release v2.1.1. Release v2.1.2 adds the reference to the published article and lets `paper0_catalogue` create the `figures/` folder when it is run on its own; data and results are the same.
 
 ## Contents
 
@@ -183,13 +186,15 @@ The CSV files in `data/` are snapshots of the Celestrak GP (General Perturbation
 
 ## AI disclosure
 
-Consistent with Elsevier policy, the manuscript that this repository accompanies includes a "Declaration of generative AI" section disclosing that an AI assistant was used during manuscript preparation for language refinement, computational scripting, and statistical sensitivity analysis. All scientific content, numerical results, and methodological choices are the responsibility of the sole author, who verified each computation independently against the open-source toolchain in this repository.
+As declared in the article, the author used Claude (Anthropic) to support drafting, language refinement, code development and testing. The author reviewed and edited the output as needed and takes full responsibility for the content.
 
 ## Citation
 
-If you use this code or data, please cite the paper and this software release:
+If you use this code or data, please cite the article and this software release:
 
-> Toson, F. (2026). *suslifepath-paper0: collision-risk index toolchain and catalogue snapshot* (v2.1.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20554997
+> Toson, F. (2026). A simplified engineering algorithm for collision risk assessment and classification of LEO satellites. *Advances in Space Research*. https://doi.org/10.1016/j.asr.2026.12.079
+>
+> Toson, F. (2026). *suslifepath-paper0: collision-risk index toolchain and catalogue snapshot* (v2.1.2) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20554997
 >
 > The concept DOI [10.5281/zenodo.20554997](https://doi.org/10.5281/zenodo.20554997) always resolves to the latest version; each release also carries its own version DOI on Zenodo.
 

@@ -18,6 +18,7 @@ clear; close all;
 THIS_DIR = fileparts(mfilename('fullpath'));
 DATA_DIR = fullfile(THIS_DIR, '..', 'data');
 FIG_DIR  = fullfile(THIS_DIR, '..', 'figures');
+if ~exist(FIG_DIR,'dir'), mkdir(FIG_DIR); end
 addpath(THIS_DIR);
 rng(20260605, 'twister');
 D = 100;                                            % draws of the priors

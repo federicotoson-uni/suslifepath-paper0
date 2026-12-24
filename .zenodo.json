@@ -10,8 +10,13 @@
       "orcid": "0000-0002-6978-3619"
     }
   ],
-  "description": "MATLAB toolchain reproducing the numerical results, figures and tables of the companion manuscript on a simplified engineering algorithm for collision risk assessment and classification of LEO satellites, from a May 2026 Celestrak General Perturbations catalogue snapshot. Version 2.1.0 adds the evaluation across the whole catalogue (14 727 active LEO objects), the Sentinel-6 end-of-life options and the collision-avoidance sensitivity of the revision for Advances in Space Research.",
+  "description": "MATLAB toolchain reproducing the numerical results, figures and tables of the article \"A simplified engineering algorithm for collision risk assessment and classification of LEO satellites\" (Advances in Space Research, 2026, https://doi.org/10.1016/j.asr.2026.12.079), from a May 2026 Celestrak General Perturbations catalogue snapshot. Version 2.1 evaluates the two indices across the whole catalogue (14 719 of the 14 727 active LEO objects; the other eight have no other operational object in their shell), the Sentinel-6 end-of-life options and the collision-avoidance sensitivity. Version 2.1.2 adds the reference to the published article and lets paper0_catalogue.m run on its own from a clean download; data and results are those of version 2.1.1, cited in the article.",
   "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.asr.2026.12.079",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
     {
       "identifier": "https://doi.org/10.48550/arXiv.2606.17947",
       "relation": "isSupplementTo",
